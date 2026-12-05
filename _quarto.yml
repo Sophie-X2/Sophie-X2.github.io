@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Your Name"
-  description: "Research in formal verification, safety, and cybersecurity."
+  description: "Research in AI/CPS safety&cybersecurity, Formal Method."
   # Replace USERNAME with your GitHub username once you have an account
   site-url: https://USERNAME.github.io
   search: false

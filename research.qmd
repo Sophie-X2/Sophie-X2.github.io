@@ -2,23 +2,30 @@
 title: "Research"
 ---
 
-[One short paragraph describing the overall goal of your research and why it
+[cyber physical systems(CPS),One short paragraph describing the overall goal of your research and why it
 matters.]
 
-## Research interests
+## Research experience/interests
 
-- **[Area 1, e.g. Formal verification]** — [one sentence on what you do here.]
-- **[Area 2, e.g. Functional safety]** — [one sentence on what you do here.]
-- **[Area 3, e.g. Automotive and industrial cybersecurity]** — [one sentence on
-  what you do here.]
+- **System safety&Cybersecurity** — CPS, AI, automotive, software
+- **AI based verification**
+- **Formal methods**
+
+
 
 ## Projects
 
-### [Project title 1]
+### SMARTEST
 
-*[Funding body or partner, 2024 – present]*
+Developed an integrated analysis approach and validated it on a real-world cyber physical
+system. Addressed domain-specific challenges, including the trustworthiness of intelligent system
+(via a novel AI-based verification method), comphrensiveness, and efficiency of the analysis;
 
-[Two or three sentences: the problem, your approach, and the outcome.]
+### Harbsafe 2
+Leveraging Large Language Models (LLMs) to design and implement an intelligent
+semantic analyzer for processing and evaluation safety and security-relevant data;
+
+
 
 ### [Project title 2]
 

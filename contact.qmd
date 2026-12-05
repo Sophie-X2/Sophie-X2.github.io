@@ -1,15 +1,15 @@
 ---
-title: "Contact"
+title: "Dr. -Ing."
 ---
 
 **Your Name**<br>
 [Your position]<br>
-[Department, University or Company]<br>
-[City, Country]
+[Department, University]<br>
+[Munich, Germany]
 
 ## Email
 
-[firstname.lastname@example.org]
+[XX.XX@example.de]
 
 ## Profiles
 
