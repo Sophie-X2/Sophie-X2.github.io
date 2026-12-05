@@ -1,0 +1,39 @@
+---
+title: "Publications"
+---
+
+See also my profiles on [Google Scholar](https://scholar.google.com/),
+[DBLP](https://dblp.org/), and [ORCID](https://orcid.org/).
+
+## 2026
+
+::: {.pub}
+**[Title of the paper]**<br>
+[Author One], **Your Name**, [Author Three]<br>
+*[Conference or Journal Name]*, 2026<br>
+[[PDF]](#) [[DOI]](#) [[Code]](#)
+:::
+
+## 2025
+
+::: {.pub}
+**[Title of the paper]**<br>
+**Your Name**, [Author Two]<br>
+*[Conference or Journal Name]*, 2025<br>
+[[PDF]](#) [[DOI]](#)
+:::
+
+::: {.pub}
+**[Title of the paper]**<br>
+[Author One], **Your Name**<br>
+*[Workshop Name]*, 2025<br>
+[[PDF]](#)
+:::
+
+## Theses
+
+::: {.pub}
+**[Thesis title]**<br>
+[PhD / Master's] thesis, [University], [Year]<br>
+[[PDF]](#)
+:::

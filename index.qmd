@@ -1,0 +1,38 @@
+---
+title: ""
+pagetitle: "Your Name"
+page-layout: full
+---
+
+::: {.hero}
+
+[FORMAL VERIFICATION / SAFETY & SECURITY]{.hero-kicker}
+
+# Your Name
+
+I am a **[your position, e.g. PhD candidate / postdoctoral researcher]** at
+**[Your University or Company]**, working on **[one-sentence summary of your
+research topic]**.
+
+My work focuses on [research area 1], [research area 2], and [research area 3].
+I am particularly interested in [a specific problem you care about].
+
+:::
+
+::: {.card-grid}
+
+[**Research**<br>[Topics and projects]{.card-sub}](research.qmd){.nav-card}
+
+[**Publications**<br>[Papers and talks]{.card-sub}](publications.qmd){.nav-card}
+
+[**Teaching**<br>[Courses and supervision]{.card-sub}](teaching.qmd){.nav-card}
+
+[**Contact**<br>[Email and profiles]{.card-sub}](contact.qmd){.nav-card}
+
+:::
+
+## News
+
+- **Sep 2026** — [Placeholder: paper accepted at Conference X.]
+- **Jun 2026** — [Placeholder: gave a talk at Workshop Y.]
+- **Mar 2026** — [Placeholder: started a new position at Z.]

@@ -1,0 +1,27 @@
+---
+title: "Research"
+---
+
+[One short paragraph describing the overall goal of your research and why it
+matters.]
+
+## Research interests
+
+- **[Area 1, e.g. Formal verification]** — [one sentence on what you do here.]
+- **[Area 2, e.g. Functional safety]** — [one sentence on what you do here.]
+- **[Area 3, e.g. Automotive and industrial cybersecurity]** — [one sentence on
+  what you do here.]
+
+## Projects
+
+### [Project title 1]
+
+*[Funding body or partner, 2024 – present]*
+
+[Two or three sentences: the problem, your approach, and the outcome.]
+
+### [Project title 2]
+
+*[Funding body or partner, 2022 – 2024]*
+
+[Two or three sentences: the problem, your approach, and the outcome.]

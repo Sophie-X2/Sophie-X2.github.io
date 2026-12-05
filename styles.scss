@@ -1,0 +1,116 @@
+/*-- scss:defaults --*/
+
+// Warm paper palette: low glare, soft contrast
+$paper: #f6f1e7;
+$paper-raised: #fbf8f1;
+$rule: #e2dacb;
+$muted: #6f6a60;
+
+$primary: #2f5d50;
+$body-bg: $paper;
+$body-color: #33302b;
+$link-color: $primary;
+$navbar-bg: $paper;
+$navbar-fg: #33302b;
+$navbar-hl: $primary;
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+$headings-font-weight: 650;
+
+/*-- scss:rules --*/
+
+body {
+  line-height: 1.65;
+}
+
+.navbar {
+  border-bottom: 1px solid $rule;
+}
+
+.navbar-title {
+  font-weight: 650;
+}
+
+main.content {
+  max-width: 820px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Home page hero */
+.hero {
+  padding: 3rem 0 1.5rem;
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    letter-spacing: -0.02em;
+    margin: 0.4rem 0 1.2rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    max-width: 42rem;
+  }
+}
+
+.hero-kicker {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: $primary;
+  font-weight: 600;
+}
+
+/* Home page navigation cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.9rem;
+  margin: 1.5rem 0 3rem;
+
+  p {
+    margin: 0;
+    display: contents;
+  }
+}
+
+.nav-card {
+  display: block;
+  padding: 1rem 1.1rem;
+  border: 1px solid $rule;
+  border-radius: 10px;
+  background: $paper-raised;
+  color: $body-color;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: $primary;
+    transform: translateY(-2px);
+  }
+}
+
+.card-sub {
+  font-size: 0.88rem;
+  color: $muted;
+}
+
+/* Publication entries */
+.pub {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid $rule;
+
+  p {
+    margin: 0;
+  }
+}
+
+h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: none;
+}
+
+.nav-footer {
+  background: $paper;
+  border-top: 1px solid $rule;
+  color: $muted;
+}

@@ -1,0 +1,15 @@
+---
+title: "Teaching"
+---
+
+## Courses
+
+| Term | Course | Role | Institution |
+|------|--------|------|-------------|
+| [WS 2025/26] | [Course name] | [Lecturer / Teaching assistant] | [University] |
+| [SS 2025] | [Course name] | [Teaching assistant] | [University] |
+
+## Supervision
+
+- **[Student name]**, [Master's / Bachelor's] thesis: *[Thesis title]*, [Year]
+- **[Student name]**, [Master's / Bachelor's] thesis: *[Thesis title]*, [Year]
